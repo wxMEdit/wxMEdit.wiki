@@ -14,6 +14,7 @@
   * 新增标签右键菜单。
   * 新增历史纪录清除功能。
   * 新增三击选择一行功能。
+  * Added inserting ordered sequence.
   * 新增 FreeBASIC 语法支持。
   * 新增将 Windows 下配置文件放在 %APPDATA% 目录中的选项。
   * 改进查找/替换支持。

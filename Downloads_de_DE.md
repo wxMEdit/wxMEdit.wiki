@@ -51,21 +51,24 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Changelog
-### 2.9.9.3
+### 3.0
   1.  neu: Anzeige/Druck von Lesezeichen unabhängig von der Zeilennummer
   2.  neu: Option zum Einschließen von Zeilenumbrüchen bei Verwendung des Punktes in regulären Ausdrücken
   3.  neu: Suchbenachrichtigung in der Statuszeile, wenn der Suchen-/Ersetzen-Dialog nicht sichtbar ist
-  4.  verbessert: Aussehen der Lesezeichen bei der Anzeige und beim Druck
-  5.  verbessert: Tabulator und Dateiende-Zeichen, bessere Unterscheidung zwischen Tabulator und Leerzeichen
-  6.  beseitigt: zu wenige Zeichen in einer Zeile bei einigen Wortumbruch-Einstellungen
-  7.  beseitigt: Breite der Elementenliste in den Einstellungen der Syntax-Hervorhebung wurden nicht aktualisiert bei Größenänderung
-  8.  beseitigt: keine Reaktion beim Zählen/Ersetzen...
-  9.  aktualisiert: Unicode block descriptions für Unicode 7.0 (benötigt ICU 54 oder höher)
-  10. neu: Übersetzung Deutsch von Ronny Steiner \<post[at]sirsteiner.de>.
-  11. neu: Übersetzung Polnisch von Adam Massalski \<massaada[at]wp.pl>.
-  12. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
+  4.  added a feature: insert ordered sequence.
+  5.  verbessert: Aussehen der Lesezeichen bei der Anzeige und beim Druck
+  6.  verbessert: Tabulator und Dateiende-Zeichen, bessere Unterscheidung zwischen Tabulator und Leerzeichen
+  7.  beseitigt: zu wenige Zeichen in einer Zeile bei einigen Wortumbruch-Einstellungen
+  8.  beseitigt: Breite der Elementenliste in den Einstellungen der Syntax-Hervorhebung wurden nicht aktualisiert bei Größenänderung
+  9.  beseitigt: keine Reaktion beim Zählen/Ersetzen...
+  10. aktualisiert: Unicode block descriptions für Unicode 7.0 (benötigt ICU 54 oder höher)
+  11. neu: Übersetzung Deutsch von Ronny Steiner \<post[at]sirsteiner.de>.
+  12. neu: Übersetzung Polnisch von Adam Massalski \<massaada[at]wp.pl>.
   13. aktualisiert: Übersetzung Vereinfachtes Chinesisch
-  14. andere kleine Änderungen und Fehlerbeseitigungen
+  14. aktualisiert: Übersetzung Traditionelles Chinesisch von Vincent_TW
+  15. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
+  16. aktualisiert: Übersetzung Spanisch von Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
+  17. andere kleine Änderungen und Fehlerbeseitigungen
 
 ### 2.9.9
   1.  neu: Kontextmenü beim Rechtsklick auf jeden Tab

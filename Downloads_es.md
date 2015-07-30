@@ -51,21 +51,24 @@
 | RHEL 5/CentOS 5   | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Hitorial de cambios
-### 2.9.9.3
+### 3.0
   1.  added new options to display/print bookmark independent of line number.
   2.  added a option whether enable dot matching new-line in regular expression.
-  3.  added a feature that show searching message in status bar when Search/Replace Dialog is invisible.
-  4.  improved bookmark appearance for displaying and printing.
-  5.  improved Tab and EOF mark pattern, make it easy to distinguish Tab mark from space mark.
-  6.  fixed that there are too few characters limited in a line with certain word wrap settings.
-  7.  fixed that width of list items in Syntax Highlighting Settings Dialog are not updated on resizing.
-  8.  fixed not responding when counting/replacing-all any zero-length assertions.
-  9.  updated Unicode block descriptions for Unicode 7.0 (require ICU 54 or higher).
-  10. added German translation by Ronny Steiner \<post[at]sirsteiner.de>.
-  11. added Polish translation by Adam Massalski \<massaada[at]wp.pl>.
-  12. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
+  3.  added a feature: show searching message in status bar when Search/Replace Dialog is invisible.
+  4.  added a feature: insert ordered sequence.
+  5.  improved bookmark appearance for displaying and printing.
+  6.  improved Tab and EOF mark pattern, make it easy to distinguish Tab mark from space mark.
+  7.  fixed that there are too few characters limited in a line with certain word wrap settings.
+  8.  fixed that width of list items in Syntax Highlighting Settings Dialog are not updated on resizing.
+  9.  fixed not responding when counting/replacing-all any zero-length assertions.
+  10. updated Unicode block descriptions for Unicode 7.0 (require ICU 54 or higher).
+  11. added German translation by Ronny Steiner \<post[at]sirsteiner.de>.
+  12. added Polish translation by Adam Massalski \<massaada[at]wp.pl>.
   13. actualizada traducción al Chino Simplificado.
-  14. otros cambios menores y correcciones de errores.
+  14. actualizada traducción al Chino Tradicional por Vincent_TW.
+  15. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
+  16. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  17. otros cambios menores y correcciones de errores.
 
 ### 2.9.9
   1.  añadido menú contextual del botón derecho para cada pestaña.

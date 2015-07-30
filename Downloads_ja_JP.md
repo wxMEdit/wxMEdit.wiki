@@ -51,21 +51,24 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## 更新履歴
-### 2.9.9.3
+### 3.0
   1.  追加 - 行番号毎にブックマークを表示/印刷するオプション.
   2.  追加 - 正規表現で改行のドット一致を有効にするオプション.
   3.  追加 - 検索/置換ダイアログが可視状態でない時、ステータスバーに検索メッセージを表示する機能
-  4.  改良 - ブックマークの表示と印刷に関する動作を改善.
-  5.  改良 - 空白とタブ文字の可読性 (タブ文字、および EOF マーク パターンの改善により).
-  6.  修正 - 特定の折り返し設定で文字数の制限が少なくなっていた問題.
-  7.  修正 - 構文の強調設定ダイアログボックス内で、更新されていない項目のリスト幅.
-  8.  修正 - 任意のゼロ長アサーションでカウント/すべて置換を実行した時の無応答
-  9.  更新 - Unicode ブロックの説明を Unicode 7.0 にアップデート (ICU 54 以上が必要).
-  10. 追加 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
-  11. 追加 -  ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
-  12. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
+  4.  added a feature: insert ordered sequence.
+  5.  改良 - ブックマークの表示と印刷に関する動作を改善.
+  6.  改良 - 空白とタブ文字の可読性 (タブ文字、および EOF マーク パターンの改善により).
+  7.  修正 - 特定の折り返し設定で文字数の制限が少なくなっていた問題.
+  8.  修正 - 構文の強調設定ダイアログボックス内で、更新されていない項目のリスト幅.
+  9.  修正 - 任意のゼロ長アサーションでカウント/すべて置換を実行した時の無応答
+  10. 更新 - Unicode ブロックの説明を Unicode 7.0 にアップデート (ICU 54 以上が必要).
+  11. 追加 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
+  12. 追加 - ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
   13. 更新 - 簡体字中国語翻訳.
-  14. その他マイナーチェンジとバグ修正.
+  14. 更新 - 繁体字中国語翻訳 by Vincent_TW.
+  15. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
+  16. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
+  17. その他マイナーチェンジとバグ修正.
 
 ### 2.9.9
   1.  追加 - タブ毎の右クリックコンテキストメニュー

@@ -51,21 +51,24 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## 改动记录
-### 2.9.9.3
+### 3.0
   1.  添加新选项显示/打印书签，独立于行号显示/打印。
   2.  添加是否在正则表达式中启用点匹配换行的选项。
   3.  添加功能：当查找/替换对话框不可见时查找信息显示在状态栏。
-  4.  改进书签的显示及打印效果。
-  5.  改进制表符标记及文件结束标记图案，以便区分制表符标记与空格标记。
-  6.  修正按特定的自动换行设置时每行字符数过少的问题。
-  7.  修正语法高亮对话框中缩放大小时，其中列表项的宽度不随之更新的问题。
-  8.  修正对零宽度断言计算次数或全部替换时卡死的问题。
-  9.  更新 Unicode 7.0 的 Unicode 块描述（需要 ICU 54 或更高版本）。
-  10. 添加德文翻译（Ronny Steiner \<post[at]sirsteiner.de>）。
-  11. 添加波兰文翻译（Adam Massalski \<massaada[at]wp.pl>）。
-  12. 更新日文翻译（Tilt \<tiltstr[at]gmail.com>）。
+  4.  added a feature: insert ordered sequence.
+  5.  改进书签的显示及打印效果。
+  6.  改进制表符标记及文件结束标记图案，以便区分制表符标记与空格标记。
+  7.  修正按特定的自动换行设置时每行字符数过少的问题。
+  8.  修正语法高亮对话框中缩放大小时，其中列表项的宽度不随之更新的问题。
+  9.  修正对零宽度断言计算次数或全部替换时卡死的问题。
+  10. 更新 Unicode 7.0 的 Unicode 块描述（需要 ICU 54 或更高版本）。
+  11. 添加德文翻译（Ronny Steiner \<post[at]sirsteiner.de>）。
+  12. 添加波兰文翻译（Adam Massalski \<massaada[at]wp.pl>）。
   13. 更新简体中文翻译。
-  14. 其他小修改及问题修正。
+  14. 更新繁体中文翻译（Vincent_TW）。
+  15. 更新日文翻译（Tilt \<tiltstr[at]gmail.com>）。
+  16. 更新西班牙文翻译（Carlos Sánchez \<carlos1994sanchez[at]gmail.com>）。
+  17. 其他小修改及问题修正。
 
 ### 2.9.9
   1.  标签上添加右键菜单。

@@ -14,6 +14,7 @@
   * 新增分頁右鍵功能表。
   * 新增歷史紀錄清除功能。
   * 新增三點選擇一行功能。
+  * Added inserting ordered sequence.
   * 新增 FreeBASIC 語法支援。
   * 新增將 Windows 下設定檔案放在 %APPDATA% 目錄中的選項。
   * 改進尋找/取代支援。
