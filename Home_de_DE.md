@@ -14,7 +14,7 @@
   * neu: Rechts-Klick-Kontextmenü für jeden Tab
   * neu: Löschen der Verläufe
   * neu: Zeilenmarkierung mit Dreifach-Klick
-  * Added inserting ordered sequence.
+  * neu: Einfügen von Zahlenfolgen
   * neu: FreeBASIC-Syntax
   * neu: Option zur Speicherung der Konfigurationsdateien in das %APPDATA%-Verzeichnis unter Windows
   * verbessert: Unterstützung für "Suchen/Ersetzen"

@@ -55,7 +55,7 @@
   1.  neu: Anzeige/Druck von Lesezeichen unabhängig von der Zeilennummer
   2.  neu: Option zum Einschließen von Zeilenumbrüchen bei Verwendung des Punktes in regulären Ausdrücken
   3.  neu: Suchbenachrichtigung in der Statuszeile, wenn der Suchen-/Ersetzen-Dialog nicht sichtbar ist
-  4.  added a feature: insert ordered sequence.
+  4.  neu: Einfügen von Zahlenfolgen
   5.  verbessert: Aussehen der Lesezeichen bei der Anzeige und beim Druck
   6.  verbessert: Tabulator und Dateiende-Zeichen, bessere Unterscheidung zwischen Tabulator und Leerzeichen
   7.  beseitigt: zu wenige Zeichen in einer Zeile bei einigen Wortumbruch-Einstellungen
