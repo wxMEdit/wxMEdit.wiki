@@ -14,7 +14,7 @@
   * Añadido menú contextual del botón derecho para cada pestaña.
   * Añadido soporte para purgar historiales.
   * Añadido seleccionar una línea con triple clic.
-  * Added inserting ordered sequence.
+  * Añadido insertar secuencia ordenada.
   * Añadido archivo de sintaxis FreeBASIC.
   * Añadida una opción para colocar los archivos de configuración en el directorio %APPDATA% bajo Windows.
   * Mejorado el soporte para "Buscar / Reemplazar".

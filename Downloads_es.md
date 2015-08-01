@@ -52,18 +52,18 @@
 -->
 ## Hitorial de cambios
 ### 3.0
-  1.  added new options to display/print bookmark independent of line number.
-  2.  added a option whether enable dot matching new-line in regular expression.
-  3.  added a feature: show searching message in status bar when Search/Replace Dialog is invisible.
-  4.  added a feature: insert ordered sequence.
-  5.  improved bookmark appearance for displaying and printing.
-  6.  improved Tab and EOF mark pattern, make it easy to distinguish Tab mark from space mark.
+  1.  añadida nuevas opciones para mostrar/imprimir marcador independiente del número de línea.
+  2.  añadida una opción de activar punto coincidencia de nueva línea en expresión regular.
+  3.  añadida una característica: Mostrar mensaje de busqueda en la barra de estado cuando el cuadro de diálogo Buscar/Reemplazar es invisible.
+  4.  añadida una característica: Insertar secuencia ordenada.
+  5.  una mejor apariencia de marcadores para visualización e impresión.
+  6.  mejorado el patrón marca de Tab y EOF, que sea fácil distinguir la marca Tab de marca de espacio.
   7.  fixed that there are too few characters limited in a line with certain word wrap settings.
-  8.  fixed that width of list items in Syntax Highlighting Settings Dialog are not updated on resizing.
-  9.  fixed not responding when counting/replacing-all any zero-length assertions.
-  10. updated Unicode block descriptions for Unicode 7.0 (require ICU 54 or higher).
-  11. added German translation by Ronny Steiner \<post[at]sirsteiner.de>.
-  12. added Polish translation by Adam Massalski \<massaada[at]wp.pl>.
+  8.  corregido que la anchura de los elementos de lista en el Diálogo de Ajustes de Resaltado de Sintaxis no se actualizan al redimensionarse.
+  9.  corregido que no responde al contar/sustituir todas las afirmaciones de longitud cero.
+  10. actualizadas las descripciones de bloques Unicode a Unicode 7.0 (requiere ICU 54 o superior).
+  11. Añadida traducción al Alemán por Ronny Steiner \<post[at]sirsteiner.de>.
+  12. Añadida traducción al Polaco por Adam Massalski \<massaada[at]wp.pl>.
   13. actualizada traducción al Chino Simplificado.
   14. actualizada traducción al Chino Tradicional por Vincent_TW.
   15. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
@@ -79,7 +79,7 @@
   6.  añadido soporte de alias de codificación para los diálogos Buscar-en-Archivos y Opciones.
   7.  añadido guardar siempre & restaurar tamaño de ventana normalizado soporte para sistemas como UNIX.
   8.  mejorada localización por título de sintaxis.
-  9.  corregidoel fallo al guardar un archivo vacío.
+  9.  corregido el fallo al guardar un archivo vacío.
   10. corregido fallo al abrir Diálogo Buscar con una longitud de línea máxima \< 100 y buscar-texto historial no vacío.
   11. corregido fallo cuando se purgaba historial buscar/reemplazar-texto inmediamente despues de iniciar wxMEdit.
   12. corregido tipo de sintaxis que siempre se reinicia al guardarse, incluso cambiado manualmente.
