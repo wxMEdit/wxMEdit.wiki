@@ -52,16 +52,16 @@
 -->
 ## 更動記錄
 ### 3.0
-  1.  added new options to display/print bookmark independent of line number.
-  2.  added a option whether enable dot matching new-line in regular expression.
-  3.  added a feature: show searching message in status bar when Search/Replace Dialog is invisible.
-  4.  added a feature: insert ordered sequence.
-  5.  improved bookmark appearance for displaying and printing.
-  6.  improved Tab and EOF mark pattern, make it easy to distinguish Tab mark from space mark.
-  7.  fixed that there are too few characters limited in a line with certain word wrap settings.
-  8.  fixed that width of list items in Syntax Highlighting Settings Dialog are not updated on resizing.
-  9.  fixed not responding when counting/replacing-all any zero-length assertions.
-  10. updated Unicode block descriptions for Unicode 7.0 (require ICU 54 or higher).
+  1.  增加新選項顯示/列印書籤，獨立於行號顯示/列印。
+  2.  增加是否在正規運算式中啟用點符合換行的選項。
+  3.  增加功能：當尋找/取代對話框不可見時尋找資訊顯示在狀態列。
+  4.  增加功能：插入有序序列。
+  5.  改進書籤的顯示及列印效果。
+  6.  改進位表符號標籤及檔案結束標籤圖案，以便區分定位符號標籤與空格標籤。
+  7.  修正按特定的自動換行設定時每行字元數過少的問題。
+  8.  修正語法高亮度對話框中縮放大小時，其中清單項的寬度不隨之更新的問題。
+  9.  修正對零寬度斷言計算次數或全部取代時卡死的問題。
+  10. 更新 Unicode 7.0 的 Unicode 區塊描述（需要 ICU 54 或更高版本）。
   11. 增加德文翻譯（Ronny Steiner \<post[at]sirsteiner.de>）。
   12. 增加波蘭文翻譯（Adam Massalski \<massaada[at]wp.pl>）。
   13. 更新簡體中文翻譯。
