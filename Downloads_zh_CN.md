@@ -3,7 +3,7 @@
 **简体中文 [正體中文](Downloads_zh_TW) [English](Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Русский](Downloads_ru_RU) [Español](Downloads_es)**
 # 下载
 ## 预发布版
-**最新的预发布版：2.9.8.3。**
+**最新的预发布版：2.9.9.3。**
 
 | 操作系统         | 体系结构     | 包 |
 |------------------|--------------|----|
@@ -16,8 +16,8 @@
 | 操作系统                     | 体系结构        | 包 |
 |------------------------------|-----------------|----|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.9-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9-win32-bin.7z) |
-| Archlinux                    | 任意            | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
 | Archlinux                    | 任意            | https://aur.archlinux.org/packages/wxmedit/ |
+| Gentoo                       | 任意            | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
 | Gentoo                       | 任意            | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |

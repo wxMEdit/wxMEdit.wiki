@@ -16,8 +16,8 @@
 | オペレーティング システム | アーキテクチャ | パッケージ |
 |------------------------------|-----------------|---------|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.9-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9-win32-bin.7z) |
-| Archlinux                    | any             | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
 | Archlinux                    | any             | https://aur.archlinux.org/packages/wxmedit/ |
+| Gentoo                       | any             | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
 | Gentoo                       | any             | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |

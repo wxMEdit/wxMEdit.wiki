@@ -16,8 +16,8 @@
 | Sistema Operativo            | Arquitectura    | Paquete |
 |------------------------------|-----------------|---------|
 | Windows                      | i386/amd64      | [wxMEdit-2.9.9_ESUpdate-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9_ESUpdate-win32-bin.7z) |
-| Archlinux                    | cualquiera      | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
 | Archlinux                    | cualquiera      | https://aur.archlinux.org/packages/wxmedit/ |
+| Gentoo                       | cualquiera      | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
 | Gentoo                       | cualquiera      | http://gpo.zugaina.org/app-text/wxmedit |
 | Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
 | Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |

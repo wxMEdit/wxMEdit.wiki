@@ -1,4 +1,4 @@
-<!-- vim: set ambw=double: -->
+<!-- vim: set ambw=single: -->
 <!-- order by Language Name in English -->
 **简体中文 [正體中文](Credits_zh_TW) [English](Credits) [Deutsch](Credits_de_DE) [日本語](Credits_ja_JP) [Polski](Credits_pl_PL) [Русский](Credits_ru_RU) [Español](Credits_es)**
 

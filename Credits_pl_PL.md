@@ -21,4 +21,4 @@
 | cfreeer           | nakładający poprawki dla wxMedit/MadEdit |
 | Nagy Gabor        | nakładający poprawki dla wxMedit/MadEdit |
 | codestation       | Twórca pakietu wxmedit w AUR             |
-| Michał Ziąbkowski | Twórca pakietu wxMedit dla Gentoo        |
+| Michał Ziąbkowski | Twórca pakietu wxmedit dla Gentoo        |
