@@ -1,6 +1,6 @@
 <!-- vim: set ambw=double: -->
 <!-- order by Language Name in English -->
-**简体中文 [正體中文](Downloads_zh_TW) [English](Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Español](Downloads_es)**
+**简体中文 [正體中文](Downloads_zh_TW) [English](Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Русский](Downloads_ru_RU) [Español](Downloads_es)**
 # 下载
 ## 预发布版
 **最新的预发布版：2.9.8.3。**

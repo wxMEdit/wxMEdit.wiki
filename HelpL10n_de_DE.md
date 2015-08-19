@@ -18,4 +18,4 @@ Es gibt zwei Wege, um eine neue Übersetzung hinzuzufügen ODER eine bestehende 
   2. Die übersetzte .po-Datei und die Wiki-Dateien wie oben beschrieben hinzufügen/aktualisieren.
   3. Ein Pull Request auslösen.
 
-Vielen Dank für Ihre Übersetzung. Ich werde Ihren Namen zur [Danksagung](Credits) hinzufügen. Und Sie können mir auch Ihre Web-Adresse senden, damit ich einen Link zu den übersetzten Seiten und Danksagungsseiten hinzufügen kann.
+Vielen Dank für Ihre Übersetzung. Ich werde Ihren Namen zur [Danksagung](Credits_de_DE) hinzufügen. Und Sie können mir auch Ihre Web-Adresse senden, damit ich einen Link zu den übersetzten Seiten und Danksagungsseiten hinzufügen kann.

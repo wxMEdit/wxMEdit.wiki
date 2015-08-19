@@ -1,6 +1,6 @@
 <!-- vim: set ambw=single: -->
 <!-- order by Language Name in English -->
-**[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) [English](Credits) Deutsch [日本語](Credits_ja_JP) [Polski](Credits_pl_PL) [Español](Credits_es)**
+**[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) [English](Credits) Deutsch [日本語](Credits_ja_JP) [Polski](Credits_pl_PL) [Русский](Credits_ru_RU) [Español](Credits_es)**
 
 |                   |                                      |
 |-------------------|--------------------------------------|
@@ -12,6 +12,7 @@
 | Denir Li          | Übersetzer für Tradit. Chinesisch    |
 | Vincent_TW        | Übersetzer für Tradit. Chinesisch    |
 | Shamil Bikineyev  | Übersetzer für Russisch              |
+| Станислав Будинов | Übersetzer für Russisch              |
 | Ronny Steiner     | Übersetzer für Deutsch               |
 | Adam Massalski    | Übersetzer für Polnisch              |
 | hobbyscripter     | Patch-Übermittler wxMEdit/MadEdit    |

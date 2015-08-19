@@ -1,6 +1,6 @@
 <!-- vim: set ambw=double: -->
 <!-- order by Language Name in English -->
-**简体中文 [正體中文](Credits_zh_TW) [English](Credits) [Deutsch](Credits_de_DE) [日本語](Credits_ja_JP) [Polski](Credits_pl_PL) [Español](Credits_es)**
+**简体中文 [正體中文](Credits_zh_TW) [English](Credits) [Deutsch](Credits_de_DE) [日本語](Credits_ja_JP) [Polski](Credits_pl_PL) [Русский](Credits_ru_RU) [Español](Credits_es)**
 
 |                   |                            |
 |-------------------|----------------------------|
@@ -12,6 +12,7 @@
 | Denir Li          | 繁体中文翻译               |
 | Vincent_TW        | 繁体中文翻译               |
 | Shamil Bikineyev  | 俄文翻译                   |
+| Станислав Будинов | 俄文翻译                   |
 | Ronny Steiner     | 德文翻译                   |
 | Adam Massalski    | 波兰文翻译                 |
 | hobbyscripter     | wxMEdit/MadEdit 补丁提交者 |

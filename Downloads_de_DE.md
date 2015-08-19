@@ -1,6 +1,6 @@
 <!-- vim: set ambw=single: -->
 <!-- order by Language Name in English -->
-**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [English](Downloads) Deutsch [日本語](Downloads_ja_JP) [Español](Downloads_es)**
+**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) [English](Downloads) Deutsch [日本語](Downloads_ja_JP) [Русский](Downloads_ru_RU) [Español](Downloads_es)**
 # Downloads
 ## Vorabversion
 **Die letzte Vorabversion ist: 2.9.9.3**

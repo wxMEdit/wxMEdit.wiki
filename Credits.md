@@ -1,6 +1,6 @@
 <!-- vim: set ambw=single: -->
 <!-- order by Language Name in English -->
-**[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) English [Deutsch](Credits_de_DE) [日本語](Credits_ja_JP) [Polski](Credits_pl_PL) [Español](Credits_es)**
+**[简体中文](Credits_zh_CN) [正體中文](Credits_zh_TW) English [Deutsch](Credits_de_DE) [日本語](Credits_ja_JP) [Polski](Credits_pl_PL) [Русский](Credits_ru_RU) [Español](Credits_es)**
 
 |                   |                                     |
 |-------------------|-------------------------------------|
@@ -12,6 +12,7 @@
 | Denir Li          | Translator for Traditional Chinese  |
 | Vincent_TW        | Translator for Traditional Chinese  |
 | Shamil Bikineyev  | Translator for Russian              |
+| Станислав Будинов | Translator for Russian              |
 | Ronny Steiner     | Translator for German               |
 | Adam Massalski    | Translator for Polish               |
 | hobbyscripter     | Patch submitter for wxMEdit/MadEdit |
