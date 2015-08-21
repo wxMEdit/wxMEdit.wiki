@@ -2,44 +2,45 @@
 <!-- order by Language Name in English -->
 **简体中文 [正體中文](Downloads_zh_TW) [English](Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Русский](Downloads_ru_RU) [Español](Downloads_es)**
 # 下载
-## 预发布版
+<!--## 预发布版
 **最新的预发布版：2.9.9.3。**
 
 | 操作系统         | 体系结构     | 包 |
 |------------------|--------------|----|
 | Windows          | i386/amd64   | [wxMEdit-2.9.9.3-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3-win32-bin.7z) |
 | 其他             | 其他         | [wxMEdit-2.9.9.3.tar.gz](http://downloads.sourceforge.net/project/wxmedit/prerelease/2.9.9.3/wxMEdit-2.9.9.3.tar.gz) |
-
+-->
 ##最新发布版
-**当前版本：2.9.9。**
+**当前版本：3.0。**
 
 | 操作系统                     | 体系结构        | 包 |
 |------------------------------|-----------------|----|
-| Windows                      | i386/amd64      | [wxMEdit-2.9.9-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9-win32-bin.7z) |
+| Windows                      | i386/amd64      | [wxMEdit-3.0_2LANGUpdate-win32-bin.7z](http://downloads.sourceforge.net/project/wxmedit/3.0/wxMEdit-3.0_2LANGUpdate-win32-bin.7z) |
 | Archlinux                    | 任意            | https://aur.archlinux.org/packages/wxmedit/ |
-| Gentoo                       | 任意            | https://secure.gitorious.org/roslin/roslin/source/app-text/wxmedit |
+| Gentoo                       | 任意            | https://gitlab.com/roslin-uberlay/roslin/tree/master/app-text/wxmedit |
 | Gentoo                       | 任意            | http://gpo.zugaina.org/app-text/wxmedit |
-| Debian 6                     | i386            | [wxmedit_2.9.9-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu44.deb) |
-| Debian 6                     | amd64           | [wxmedit_2.9.9-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu44.deb) |
-| Debian 7 / Ubuntu 12-13      | mipsel          | [wxmedit_2.9.9-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_mipsel-icu48.deb) |
-| Debian 7 / Ubuntu 12-13      | i386            | [wxmedit_2.9.9-1_i386-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu48.deb) |
-| Debian 7 / Ubuntu 12-13      | amd64           | [wxmedit_2.9.9-1_amd64-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu48.deb) |
-| Ubuntu 14                    | i386            | [wxmedit_2.9.9-1_i386-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_i386-icu52.deb) |
-| Ubuntu 14                    | amd64           | [wxmedit_2.9.9-1_amd64-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit_2.9.9-1_amd64-icu52.deb) |
-| RHEL 6 / CentOS 6            | i386            | [wxmedit-2.9.9-1.i386-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-1.i386-icu42.rpm) |
-| RHEL 6 / CentOS 6            | amd64           | [wxmedit-2.9.9-1.x86_64-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-1.x86_64-icu42.rpm) |
-| Fedora 19-20                 | i686            | [wxmedit-2.9.9-1.i686-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-1.i686-icu50.rpm) |
-| Fedora 19-20/RHEL 7/CentOS 7 | amd64           | [wxmedit-2.9.9-1.x86_64-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-1.x86_64-icu50.rpm) |
-| Fedora 21                    | i686            | [wxmedit-2.9.9-1.i686-icu52.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-1.i686-icu52.rpm) |
-| Fedora 21                    | amd64           | [wxmedit-2.9.9-1.x86_64-icu52.rpm](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-1.x86_64-icu52.rpm) |
-| FreeBSD 8                    | i386            | [wxmedit-2.9.9-i386-icu53-fb84.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-i386-icu53-fb84.txz) |
-| FreeBSD 8                    | amd64           | [wxmedit-2.9.9-amd64-icu53-fb84.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-amd64-icu53-fb84.txz) |
-| FreeBSD 9                    | i386            | [wxmedit-2.9.9-i386-icu53-fb93.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-i386-icu53-fb93.txz) |
-| FreeBSD 9                    | amd64           | [wxmedit-2.9.9-amd64-icu53-fb93.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-amd64-icu53-fb93.txz) |
-| FreeBSD 10                   | i386            | [wxmedit-2.9.9-i386-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-i386-icu53.txz) |
-| FreeBSD 10                   | amd64           | [wxmedit-2.9.9-amd64-icu53.txz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxmedit-2.9.9-amd64-icu53.txz) |
-| Mac OS X                     | i386/amd64      | [wxMEdit-2.9.9.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9.tar.gz) 并参见[这里](https://github.com/hltj/wxMEdit/issues/57)安装 |
-| 其他                         | 任意            | [wxMEdit-2.9.9.tar.gz](http://downloads.sourceforge.net/project/wxmedit/2.9.9/wxMEdit-2.9.9.tar.gz) |
+| Debian 6                     | i386            | [wxmedit_3.0-1_i386-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_i386-icu44.deb) |
+| Debian 6                     | amd64           | [wxmedit_3.0-1_amd64-icu44.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_amd64-icu44.deb) |
+| Debian 7                     | mipsel          | [wxmedit_3.0-1_mipsel-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_mipsel-icu48.deb) |
+| Debian 7 / Ubuntu 12-13      | i386            | [wxmedit_3.0-1_i386-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_i386-icu48.deb) |
+| Debian 7 / Ubuntu 12-13      | amd64           | [wxmedit_3.0-1_amd64-icu48.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_amd64-icu48.deb) |
+| Debian 8                     | i386            | [wxmedit_3.0-1_i386-wx3-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_i386-wx3-icu52.deb) |
+| Debian 8                     | amd64           | [wxmedit_3.0-1_amd64-wx3-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_amd64-wx3-icu52.deb) |
+| Ubuntu 14-15                 | i386            | [wxmedit_3.0-1_i386-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_i386-icu52.deb) |
+| Ubuntu 14-15                 | amd64           | [wxmedit_3.0-1_amd64-icu52.deb](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit_3.0-1_amd64-icu52.deb) |
+| RHEL 6 / CentOS 6            | i386            | [wxmedit-3.0-1.i386-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-1.i386-icu42.rpm) |
+| RHEL 6 / CentOS 6            | amd64           | [wxmedit-3.0-1.x86_64-icu42.rpm](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-1.x86_64-icu42.rpm) |
+| RHEL 7 / CentOS 7            | amd64           | [wxmedit-3.0-1.x86_64-icu50.rpm](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-1.x86_64-icu50.rpm) |
+| Fedora 21                    | i686            | [wxmedit-3.0-1.i686-icu52.rpm](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-1.i686-icu52.rpm) |
+| Fedora 21                    | amd64           | [wxmedit-3.0-1.x86_64-icu52.rpm](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-1.x86_64-icu52.rpm) |
+| Fedora 22                    | i686            | [wxmedit-3.0-1.i686-icu54.rpm](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-1.i686-icu54.rpm) |
+| Fedora 22                    | amd64           | [wxmedit-3.0-1.x86_64-icu54.rpm](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-1.x86_64-icu54.rpm) |
+| FreeBSD 9                    | i386            | [wxmedit-3.0-i386-icu55-fb93.txz](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-i386-icu55-fb93.txz) |
+| FreeBSD 9                    | amd64           | [wxmedit-3.0-amd64-icu55-fb93.txz](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-amd64-icu55-fb93.txz) |
+| FreeBSD 10                   | i386            | [wxmedit-3.0-i386-icu55.txz](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-i386-icu55.txz) |
+| FreeBSD 10                   | amd64           | [wxmedit-3.0-amd64-icu55.txz](http://downloads.sourceforge.net/project/wxmedit/3.0/wxmedit-3.0-amd64-icu55.txz) |
+| Mac OS X                     | i386/amd64      | [wxMEdit-3.0_2LANGUpdate.tar.gz](http://downloads.sourceforge.net/project/wxmedit/3.0/wxMEdit-3.0_2LANGUpdate.tar.gz) 并参见[这里](https://github.com/hltj/wxMEdit/issues/57)安装 |
+| 其他                         | 任意            | [wxMEdit-3.0_2LANGUpdate.tar.gz](http://downloads.sourceforge.net/project/wxmedit/3.0/wxMEdit-3.0_2LANGUpdate.tar.gz) |
 
 <!--用于 RHEL 5 / CentOS 5 的 wxMEdit 依赖于 libicu-4.2.1 和 libicu-devel-4.2.1。可以用 Remi RPM 包：
 
