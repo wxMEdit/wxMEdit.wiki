@@ -1,6 +1,6 @@
 <!-- vim: set ambw=double: -->
 <!-- order by Language Name in English -->
-**[简体中文](Home_zh_CN) 正體中文 [English](/hltj/wxMEdit/wiki) [Deutsch](Home_de_DE) [日本語](Home_ja_JP) [Русский](Home_ru_RU) [Español](Home_es)**
+**[简体中文](Home_zh_CN) 正體中文 [English](/hltj/wxMEdit/wiki) [Deutsch](Home_de_DE) [日本語](Home_ja_JP) [Polski](Home_pl_PL) [Русский](Home_ru_RU) [Español](Home_es)**
 ## wxMEdit
   * wxMEdit 是一個用 C++、wxWidgets 實現的跨平台的文字/十六進位編輯器。
   * wxMEdit 是已停止開發的 [MadEdit](http://sourceforge.net/projects/madedit/) 的改進版。

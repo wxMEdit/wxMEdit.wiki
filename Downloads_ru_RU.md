@@ -1,6 +1,6 @@
 <!-- vim: set ambw=single: -->
 <!-- order by Language Name in English -->
-**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) English(Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) Русский [Español](Downloads_es)**
+**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) English(Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Polski](Downloads_pl_PL) Русский [Español](Downloads_es)**
 # Загрузки
 <!--## Предварительный выпуск
 **Последний предварительный выпуск: 2.9.9.3 .**

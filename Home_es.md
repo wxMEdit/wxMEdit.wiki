@@ -1,6 +1,6 @@
 <!-- vim: set ambw=single: -->
 <!-- order by Language Name in English -->
-**[简体中文](Home_zh_CN) [正體中文](Home_zh_TW) [English](/hltj/wxMEdit/wiki) [Deutsch](Home_de_DE) [日本語](Home_ja_JP) [Русский](Home_ru_RU) Español**
+**[简体中文](Home_zh_CN) [正體中文](Home_zh_TW) [English](/hltj/wxMEdit/wiki) [Deutsch](Home_de_DE) [日本語](Home_ja_JP) [Polski](Home_pl_PL) [Русский](Home_ru_RU) Español**
 ## wxMEdit
   * wxMEdit es un Editor Texto/Hexadecimal multiplataforma escrito en C++ & wxWidgets.
   * wxMEdit es una versión mejorada de [MadEdit](http://sourceforge.net/projects/madedit/) que ha sido descontinuado.

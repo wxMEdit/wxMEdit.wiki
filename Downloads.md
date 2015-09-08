@@ -1,6 +1,6 @@
 <!-- vim: set ambw=single: -->
 <!-- order by Language Name in English -->
-**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) English [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Русский](Downloads_ru_RU) [Español](Downloads_es)**
+**[简体中文](Downloads_zh_CN) [正體中文](Downloads_zh_TW) English [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Polski](Downloads_pl_PL) [Русский](Downloads_ru_RU) [Español](Downloads_es)**
 # Downloads
 <!--## Prerelease
 **The lastest prerelease is: 2.9.9.3 .**
