@@ -53,17 +53,36 @@
 | RHEL 5/CentOS 5   | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Hitorial de cambios
-### 3.0.2
-3.0.2
-  1.  fixed newline redundance when copying in regular text mode.
-  2.  actualizada traducción al Chino Tradicional por Vincent_TW.
-  3.  actualizada traducción al Ruso por Станислав Будинов \<stabud[at]yandex.ru>.
+### 3.1
+3.1
+  1.  added a new killer feature: word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+  2.  added a new killer feature: word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
+  3.  added new feature: column align.
+  4.  added toolbar icon & shortcut for Inserting Ordered Sequence.
+  5.  changed End-of-Line mark patterns.
+  6.  updated Unicode block descriptions for Unicode 8.0 (require ICU 56 or higher).
+  7.  fixed incorrect word boundary with non-English characters when selecting word.
+  8.  fixed incorrect word-wrap with non-English letters.
+  9.  fixed broken characters input with numpad in wxMEdit that built with wxWidgets-3.0 GTK2.
+  10. fixed incorrect behavior of when Ctrl-Backspace pressed at beginning of a text file OR at zero-width selection in column mode.
+  11. fixed that cannot select the whole word wraped in different lines by double-click.
+  12. fixed that triple-click cannot select a whole wrapped line.
+  13. fixed that files are not keep in hex mode after restart & restore.
+  14. fixed newline redundance when copying in regular text mode.
+  15. actualizada traducción al Chino Simplificado.
+  16. actualizada traducción al Chino Tradicional por Vincent_TW.
+  17. actualizada traducción al Ruso por Станислав Будинов \<stabud[at]yandex.ru>.
+  18. actualizada traducción al Alemán por Ronny Steiner \<post[at]sirsteiner.de>.
+  19. actualizada traducción al Polaco por Adam Massalski \<massaada[at]wp.pl>.
+  20. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  21. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
+  22. otros cambios menores y correcciones de errores.
 
 ### 3.0
-  1.  añadida nuevas opciones para mostrar/imprimir marcador independiente del número de línea.
-  2.  añadida una opción de activar punto coincidencia de nueva línea en expresión regular.
-  3.  añadida una característica: Mostrar mensaje de busqueda en la barra de estado cuando el cuadro de diálogo Buscar/Reemplazar es invisible.
-  4.  añadida una característica: Insertar secuencia ordenada.
+  1.  added a new killer feature: Insertar secuencia ordenada.
+  2.  añadida nuevas opciones para mostrar/imprimir marcador independiente del número de línea.
+  3.  añadida una opción de activar punto coincidencia de nueva línea en expresión regular.
+  4.  añadida una característica: Mostrar mensaje de busqueda en la barra de estado cuando el cuadro de diálogo Buscar/Reemplazar es invisible.
   5.  una mejor apariencia de marcadores para visualización e impresión.
   6.  mejorado el patrón marca de Tab y EOF, que sea fácil distinguir la marca Tab de marca de espacio.
   7.  fixed that there are too few characters limited in a line with certain word wrap settings.
@@ -97,25 +116,6 @@
   16. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   17. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
   18. otros cambios menores y correcciones de errores.
-
-### 2.9.8
-  1.  añadida más opciones para pegar  como hexadecimal-cadena en área hexadecimal al editar en modo hexadecimal.
-  2.  añadida nueva característica: Pegado con Sobreescritura en Area Hexadecimal.
-  3.  añadido alias de codificaciónes usadas más comunes y mostrarlos en Diálogo de Conversión de Codificación.
-  4.  añadido soporte de localización cuando se abre la página de inicio y descargas.
-  5.  añadido soporte para traducciones chinas zh_HK, zh_MO, zh_SG y zh.
-  6.  añadida una opción para colocar los archivos de configuración en el directorio %APPDATA% bajo Windows.
-  7.  hecho grande el tamaño de la ventana por defecto.
-  8.  hecha comprobación de actualización manual de forma asincrónica al igual que la comprobación de actualización automática.
-  9.  mejorados los grupos de codificación.
-  10. errores corregidos detectados por clang-analyzer.
-  11. corregida pérdida de memoria al terminar de depurar bajo Windows.
-  12. actualizado empaquetado FreeBSD que cambio a pkgng a través de puertos.
-  13. actualizada traducción al Chino Simplificado.
-  14. actualizada traducción al Chino Tradicional por Vincent_TW.
-  15. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  16. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
-  17. otros cambios menores y correcciones de errores.
 
 Ver [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) para más cambios.
 

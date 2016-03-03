@@ -53,17 +53,36 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## 更新履歴
-### 3.0.2
-3.0.2
-  1.  修正 - 標準テキストモードでコピーした時の改行の冗長.
-  2.  更新 - 繁体字中国語翻訳 by Vincent_TW.
-  3.  更新 - ロシア語翻訳 by Станислав Будинов \<stabud[at]yandex.ru>.
+### 3.1
+3.1
+  1.  added a new killer feature: word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+  2.  added a new killer feature: word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
+  3.  added new feature: column align.
+  4.  added toolbar icon & shortcut for Inserting Ordered Sequence.
+  5.  changed End-of-Line mark patterns.
+  6.  updated Unicode block descriptions for Unicode 8.0 (require ICU 56 or higher).
+  7.  fixed incorrect word boundary with non-English characters when selecting word.
+  8.  fixed incorrect word-wrap with non-English letters.
+  9.  fixed broken characters input with numpad in wxMEdit that built with wxWidgets-3.0 GTK2.
+  10. fixed incorrect behavior of when Ctrl-Backspace pressed at beginning of a text file OR at zero-width selection in column mode.
+  11. fixed that cannot select the whole word wraped in different lines by double-click.
+  12. fixed that triple-click cannot select a whole wrapped line.
+  13. fixed that files are not keep in hex mode after restart & restore.
+  14. fixed newline redundance when copying in regular text mode.
+  15. 更新 - 簡体字中国語翻訳.
+  16. 更新 - 繁体字中国語翻訳 by Vincent_TW.
+  17. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
+  18. 更新 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
+  19. 更新 - ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
+  20. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
+  21. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
+  22. その他マイナーチェンジとバグ修正.
 
 ### 3.0
-  1.  追加 - 行番号毎にブックマークを表示/印刷するオプション.
-  2.  追加 - 正規表現で改行のドット一致を有効にするオプション.
-  3.  追加 - 検索/置換ダイアログが可視状態でない時、ステータスバーに検索メッセージを表示する機能.
-  4.  追加 - 順序付きシーケンスを挿入.
+  1.  added a new killer feature: 順序付きシーケンスを挿入.
+  2.  追加 - 行番号毎にブックマークを表示/印刷するオプション.
+  3.  追加 - 正規表現で改行のドット一致を有効にするオプション.
+  4.  追加 - 検索/置換ダイアログが可視状態でない時、ステータスバーに検索メッセージを表示する機能.
   5.  改良 - ブックマークの表示と印刷に関する動作を改善.
   6.  改良 - 空白とタブ文字の可読性 (タブ文字、および EOF マーク パターンの改善により).
   7.  修正 - 特定の折り返し設定で文字数の制限が少なくなっていた問題.
@@ -97,25 +116,6 @@
   16. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
   17. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>
   18. その他マイナーチェンジとバグ修正.
-
-### 2.9.8
-  1.  追加 - 16 進モードで編集中、16 進領域に 16 進文字列を貼り付ける際の選択肢
-  2.  新たに追加された機能: 16進領域への上書き貼り付け
-  3.  追加 - 一般的なエンコーディングのエイリアスを使用してエンコーディング変換ダイアログボックスを表示
-  4.  追加 - ツールから開かれるホームページとダウンロードページを多言語化
-  5.  追加 - 中国語翻訳 zh_HK, zh_MO, zh_SG および zh に対応
-  6.  追加 - Windows の %APPDATA% ディレクトリに構成設定ファイルを配置するオプション
-  7.  デフォルトウィンドウサイズを大きめに変更
-  8.  アップデートの自動確認と同じように手動アップデートで非同期的にチェック
-  9.  改良 - エンコーディング グループ
-  10. 修正 - clang-analyzer によるバグ検出.
-  11. 修正 - Windows におけるデバッグ完了時のメモリリーク警告
-  12. 更新 - FreeBSD のパッケージングをポート経由の pkgng に切り替え
-  13. 更新 - 簡体字中国語翻訳
-  14. 更新 - 繁体字中国語翻訳 by Vincent_TW.
-  15. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  16. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
-  17. その他マイナーチェンジとバグ修正.
 
 更に詳細な情報は [更新履歴](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) をご覧ください。
 

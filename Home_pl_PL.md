@@ -9,12 +9,16 @@
   * Celem tego projektu jest zapewnienie stałego utrzymania edytora tekstu/heksadecymalnego z obsługą błedów, poprawek, ulepszeń i refactor.
 
 ## Główne zmiany od MadEdit 0.2.9
+  * Added new **killer features**:
+     * BOM support for GB18030.
+     * Wstawianie uporządkowanej sekwencji znaków.
+     * Word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+     * Word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
   * Dodano automatyczne sprawdzanie aktualizacji.
   * Dodano obsługę zakładek.
   * Dodano pod prawym przyciskiem myszy menu kontekstowe dla każdej karty.
   * Dodano czyszczenie historii.
   * Dodano zaznaczanie linii trzykrotnym kliknięciem.
-  * Dodano wstawianie uporządkowanej sekwencji znaków.
   * Dodano plik podświetlania składni dla FreeBASIC.
   * Dodano opcję, aby umieścić pliki konfiguracyjne w katalogu %APPDATA% pod Windows.
   * Poprawiono obsługę "Znajdź/Zamień".
@@ -52,7 +56,7 @@ Zobacz [ChangeLog](/hltj/wxMEdit/blob/master/ChangeLog) więcej zmian.
     * KOI8-R/U;
     * MS936(GBK\*), GB18030, MS950(Big5\*), Windows-31J(Shift-JIS\*);
     * itd.
-  * Obsługuje nie bitmapowe znaki Unicode, takie jak CJK Ext-B/C/D, litery Miao, symbole matematyczne, symbole muzyczne, Emoji itp, symbole matematyczne i cyfry, symbole muzyczne, Emoji itp.
+  * Obsługuje nie bitmapowe znaki Unicode, takie jak CJK Ext-B/C/D/E, litery Miao, symbole matematyczne, symbole muzyczne, Emoji itp, symbole matematyczne i cyfry, symbole muzyczne, Emoji itp.
    * Jeśli znak wprowadzony przez użytkownika nie jest obsługiwany przez domyślne kodowanie, to będzie on przekonwertowany do formatu Unicode escape(jedynie format kodowania w punkt obsługiwany obecnie)
   * Wyrażenia regularne dla Wyszukaj i Zamień.
   * Otwiera wiele plików w jednej instancji.

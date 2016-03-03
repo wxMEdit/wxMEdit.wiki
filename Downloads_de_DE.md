@@ -53,17 +53,36 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Changelog
-### 3.0.2
-3.0.2
-  1.  fixed newline redundance when copying in regular text mode
-  2.  aktualisiert: Übersetzung Traditionelles Chinesisch von Vincent_TW
-  3.  aktualisiert: Übersetzung Russisch von Станислав Будинов \<stabud[at]yandex.ru>
+### 3.1
+3.1
+  1.  added a new killer feature: word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+  2.  added a new killer feature: word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
+  3.  added new feature: column align.
+  4.  added toolbar icon & shortcut for Inserting Ordered Sequence.
+  5.  changed End-of-Line mark patterns.
+  6.  updated Unicode block descriptions for Unicode 8.0 (require ICU 56 or higher).
+  7.  fixed incorrect word boundary with non-English characters when selecting word.
+  8.  fixed incorrect word-wrap with non-English letters.
+  9.  fixed broken characters input with numpad in wxMEdit that built with wxWidgets-3.0 GTK2.
+  10. fixed incorrect behavior of when Ctrl-Backspace pressed at beginning of a text file OR at zero-width selection in column mode.
+  11. fixed that cannot select the whole word wraped in different lines by double-click.
+  12. fixed that triple-click cannot select a whole wrapped line.
+  13. fixed that files are not keep in hex mode after restart & restore.
+  14. fixed newline redundance when copying in regular text mode.
+  15. aktualisiert: Übersetzung Vereinfachtes Chinesisch
+  16. aktualisiert: Übersetzung Traditionelles Chinesisch von Vincent_TW
+  17. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
+  18. aktualisiert: Übersetzung Deutsch von Ronny Steiner \<post[at]sirsteiner.de>.
+  19. aktualisiert: Übersetzung Polnisch von Adam Massalski \<massaada[at]wp.pl>.
+  20. aktualisiert: Übersetzung Spanisch von Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
+  21. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
+  22. andere kleine Änderungen und Fehlerbeseitigungen
 
 ### 3.0
-  1.  neu: Anzeige/Druck von Lesezeichen unabhängig von der Zeilennummer
-  2.  neu: Option zum Einschließen von Zeilenumbrüchen bei Verwendung des Punktes in regulären Ausdrücken
-  3.  neu: Suchbenachrichtigung in der Statuszeile, wenn der Suchen-/Ersetzen-Dialog nicht sichtbar ist
-  4.  neu: Einfügen von Zahlenfolgen
+  1.  added a new killer feature: Einfügen von Zahlenfolgen
+  2.  neu: Anzeige/Druck von Lesezeichen unabhängig von der Zeilennummer
+  3.  neu: Option zum Einschließen von Zeilenumbrüchen bei Verwendung des Punktes in regulären Ausdrücken
+  4.  neu: Suchbenachrichtigung in der Statuszeile, wenn der Suchen-/Ersetzen-Dialog nicht sichtbar ist
   5.  verbessert: Aussehen der Lesezeichen bei der Anzeige und beim Druck
   6.  verbessert: Tabulator und Dateiende-Zeichen, bessere Unterscheidung zwischen Tabulator und Leerzeichen
   7.  beseitigt: zu wenige Zeichen in einer Zeile bei einigen Wortumbruch-Einstellungen
@@ -97,25 +116,6 @@
   16. aktualisiert: Übersetzung Spanisch von Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
   17. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
   18. andere kleine Änderungen und Fehlerbehebungen
-
-### 2.9.8
-  1.  neu: mehr Möglichkeiten beim Einfügen als Hex-String im Hex-Bereich beim Editieren im Hex-Modus.
-  2.  neu: Einfügen mit Überschreiben im Hex-Bereich
-  3.  neu: mehr gebräuchliche Codierungsaliase und deren Anzeige im Codierung-umwandeln-Dialog
-  4.  neu: Unterstützung der Lokalisierung beim Öffnen der Homepage und Download-Seite
-  5.  neu: Chinesische Sprachunterstützung für zh_HK, zh_MO, zh_SG und zh
-  6.  neu: Option zum Abspeichern der Konfigurationsdateien in das %APPDATA%-Verzeichnis unter Windows
-  7.  geändert: Standard-Fenstergröße vergrößert
-  8.  made manual update checking asynchronously as same as automatic update checking.
-  9.  verbessert: Codierungsgruppen
-  10. beseitigt: Fehler, die von clang-analyzer entdeckt wurden
-  11. beseitigt: Speicherleck-Warnung, wenn das Debuggen unter Windows beendet wurde
-  12. aktualisiert: FreeBSD Paketerstellung, da die Umstellung auf pkgng über ports erfolgte
-  13. aktualisiert: Übersetzung Vereinfachtes Chinesisch
-  14. aktualisiert: Übersetzung Traditionelles Chinesisch von Vincent_TW
-  15. aktualisiert: Übersetzung Spanisch von Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  16. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>.
-  17. andere kleine Änderungen und Fehlerbehebungen
 
   Weitere Änderungen siehe [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog)
 

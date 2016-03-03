@@ -53,17 +53,36 @@
 | RHEL 5/CentOS 5  | amd64        | [libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm](ftp://ftp.pbone.net/mirror/rpms.famillecollet.com/enterprise/5/php55/x86_64/libicu-devel-4.2.1-9.1.el5.remi.x86_64.rpm) |
 -->
 ## Журнал изменений
-### 3.0.2
-3.0.2
-  1.  fixed newline redundance when copying in regular text mode.
-  2.  обновлен перевод на традиционный китайский от Vincent_TW.
-  3.  обновлена русская локализация от Станислав Будинов \<stabud[at]yandex.ru>.
+### 3.1
+3.1
+  1.  added a new killer feature: word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+  2.  added a new killer feature: word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
+  3.  added new feature: column align.
+  4.  added toolbar icon & shortcut for Inserting Ordered Sequence.
+  5.  changed End-of-Line mark patterns.
+  6.  updated Unicode block descriptions for Unicode 8.0 (require ICU 56 or higher).
+  7.  fixed incorrect word boundary with non-English characters when selecting word.
+  8.  fixed incorrect word-wrap with non-English letters.
+  9.  fixed broken characters input with numpad in wxMEdit that built with wxWidgets-3.0 GTK2.
+  10. fixed incorrect behavior of when Ctrl-Backspace pressed at beginning of a text file OR at zero-width selection in column mode.
+  11. fixed that cannot select the whole word wraped in different lines by double-click.
+  12. fixed that triple-click cannot select a whole wrapped line.
+  13. fixed that files are not keep in hex mode after restart & restore.
+  14. fixed newline redundance when copying in regular text mode.
+  15. обновлен перевод на традиционный китайский от Vincent_TW.
+  16. обновлена русская локализация от Станислав Будинов \<stabud[at]yandex.ru>.
+  17. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
+  18. обновлена немецкая локализация от Ronny Steiner \<post[at]sirsteiner.de>.
+  19. обновлена польская локализация от Adam Massalski \<massaada[at]wp.pl>.
+  20. обновлена испанская локализация от Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  21. обновлена японская локализация от Tilt \<tiltstr[at]gmail.com>.
+  22. другие незначительные изменения и исправления.
 
 ### 3.0
-  1.  добавлены новые опции для отображения и печати закладок, независимо от номера строки.
-  2.  добавлена опция включения\отключения точки соответствия новой линии в регулярном выражении.
-  3.  добавлена возможность: показать поиск сообщений в строке состояния (StatusBar) когда диалоговое окно поиска и замены находится в невидимом состоянии.
-  4.  добавлена возможность: вставка упорядоченной последовательности.
+  1.  added a new killer feature: вставка упорядоченной последовательности.
+  2.  добавлены новые опции для отображения и печати закладок, независимо от номера строки.
+  3.  добавлена опция включения\отключения точки соответствия новой линии в регулярном выражении.
+  4.  добавлена возможность: показать поиск сообщений в строке состояния (StatusBar) когда диалоговое окно поиска и замены находится в невидимом состоянии.
   5.  улучшение внешнего вида закладок для отображения и печати.
   6.  улучшены маркеры Tab и EOF, что делает улучшенное различие между маркерами Tab и пробела.
   7.  исправлено: было слишком мало символов ограничения в соответствии с настройками обрезания некоторых слов.
@@ -97,25 +116,6 @@
   16. обновлен перевод на испанский от Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   17. обновлен перевод на японский от Tilt \<tiltstr[at]gmail.com>.
   18. другие незначительные изменения и исправления.
-
-### 2.9.8
-  1.  добавлен более широкий выбор при вставке hex строки в hex области при редактировании в hex режиме.
-  2.  добавлена новая функция: вставка с заменой в области Hex.
-  3.  добавлены часто используемые псевдонимы кодировок и вывод их в диалоговом окне преобразования кодировки.
-  4.  добавлена поддержка локализации при открытии домашней страницы и страницы загрузки.
-  5.  добавлена поддержка китайского перевода zh_HK, zh_MO, zh_SG и zh.
-  6.  Добавлена возможность размещать файлы конфигурации в каталоге %APPDATA% на системе Windows.
-  7.  сделан больше размер окна по умолчанию.
-  8.  сделано обновление вручную, проверка асинхронно, а так же автоматическая проверка обновлений.
-  9.  улучшена группировка кодировок.
-  10. исправлены ошибки, обнаруженные clang-analyzer.
-  11. исправлено предупреждение утечки памяти при завершении отладки под Windows.
-  12. обновлен пакет FreeBSD, который переключается на pkgng через порты.
-  13. обновлен перевод на упрощенный китайский.
-  14. обновлен перевод на традиционный китайский от Vincent_TW.
-  15. обновлен перевод на испанский от Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  16. обновлен перевод на японский от Tilt \<tiltstr[at]gmail.com>.
-  17. другие незначительные изменения и исправления.
 
 Смотрите [ChangeLog](https://github.com/hltj/wxMEdit/blob/master/ChangeLog) для подробного количества изменений.
 

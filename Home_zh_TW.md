@@ -9,12 +9,16 @@
   * 本項目旨在提供一個持續維護、有 bug 修護、功能改善及重構的文字/十六進位編輯器。
 
 ## 相對 MadEdit 0.2.9 主要更動
+  * Added new **killer features**:
+     * BOM support for GB18030.
+     * 插入有序序列。
+     * Word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+     * Word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
   * 新增自動更新檢測功能。
   * 新增書籤功能。
   * 新增分頁右鍵功能表。
   * 新增歷史紀錄清除功能。
   * 新增三點選擇一行功能。
-  * 新增插入有序序列功能。
   * 新增 FreeBASIC 語法支援。
   * 新增將 Windows 下設定檔案放在 %APPDATA% 目錄中的選項。
   * 改進尋找/取代支援。
@@ -52,7 +56,7 @@
     * KOI8-R/U；
     * MS936(GBK\*)、GB18030、MS950(Big5\*)、Windows-31J(Shift-JIS\*)；
     * 等等。
-  * 支援 non-BMP Unicode 字元，如 Ext-B/C/D 中文字、苗文、數學用字母、音樂符號、Emoji 等。
+  * 支援 non-BMP Unicode 字元，如 Ext-B/C/D/E 中文字、苗文、數學用字母、音樂符號、Emoji 等。
   * 如果目前編碼不支援輸入的字元，該字元會轉為 Unicode 轉義格式（目前只支援 Unicode 碼值格式）。
   * 正規運算式尋找/取代。
   * 單個執行個體開啟多個檔案。

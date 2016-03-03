@@ -9,12 +9,16 @@
   * Das Ziel des Projektes ist die Entwicklung eines kontinuierlich gepflegten Text-/Hexadezimal-Editors mit Fehlerbehebungen, Verbesserungen und Refactoring.
 
 ## Hauptänderungen zu MadEdit 0.2.9
+  * Added new **killer features**:
+     * BOM support for GB18030.
+     * Einfügen von Zahlenfolgen
+     * Word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+     * Word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
   * neu: automatische Suche nach Updates
   * neu: Lesezeichenunterstützung
   * neu: Rechts-Klick-Kontextmenü für jeden Tab
   * neu: Löschen der Verläufe
   * neu: Zeilenmarkierung mit Dreifach-Klick
-  * neu: Einfügen von Zahlenfolgen
   * neu: FreeBASIC-Syntax
   * neu: Option zur Speicherung der Konfigurationsdateien in das %APPDATA%-Verzeichnis unter Windows
   * verbessert: Unterstützung für "Suchen/Ersetzen"
@@ -52,7 +56,7 @@ Weitere Änderungen siehe [ChangeLog](/hltj/wxMEdit/blob/master/ChangeLog).
     * KOI8-R/U;
     * MS936(GBK\*), GB18030, MS950(Big5\*), Windows-31J(Shift-JIS\*);
     * usw.
-  * Unterstützung von Nicht-BMP-Unicode-Zeichen wie CJK Ext-B/C/D, Miao Buchstaben, Mathematische Symbole, Musikalische Symbole, Emoji, usw.
+  * Unterstützung von Nicht-BMP-Unicode-Zeichen wie CJK Ext-B/C/D/E, Miao Buchstaben, Mathematische Symbole, Musikalische Symbole, Emoji, usw.
   * Bei Eingabe eines Zeichens, welches von der aktuellen Codierung nicht unterstützt wird, wird dieses Zeichen umgewandelt in eine Escapesequenz in Unicode (nur das Code-Point-Format wird aktuell unterstützt)
   * Reguläre Ausdrücke beim Suchen/Ersetzen
   * Öffnen mehrerer Dateien in einer Instanz

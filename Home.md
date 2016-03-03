@@ -9,12 +9,16 @@
   * The purpose of this project is to provide a continually maintained text/hex editor with bug fixes, improvements and refactor.
 
 ## Mainly Changes from MadEdit 0.2.9
+  * Added new **killer features**:
+     * BOM support for GB18030.
+     * Inserting ordered sequence.
+     * Word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+     * Word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
   * Added automatically checking for updates.
   * Added bookmark support.
   * Added right-click context menu for each tab.
   * Added purging histories support.
   * Added selecting a line by triple click.
-  * Added inserting ordered sequence.
   * Added FreeBASIC syntax file.
   * Added an option to place configuration files into %APPDATA% directory under Windows.
   * Improved support for "Find / Replace".
@@ -52,7 +56,7 @@ See [ChangeLog](/hltj/wxMEdit/blob/master/ChangeLog) for more changes.
     * KOI8-R/U;
     * MS936(GBK\*), GB18030, MS950(Big5\*), Windows-31J(Shift-JIS\*);
     * etc.
-  * Supports non-BMP Unicode Characters Such as CJK Ext-B/C/D, Miao Letters, Mathematical Alphanumeric Symbols, Musical Symbols, Emoji, etc.
+  * Supports non-BMP Unicode Characters Such as CJK Ext-B/C/D/E, Miao Letters, Mathematical Alphanumeric Symbols, Musical Symbols, Emoji, etc.
   * If users input a character that is not supported by current encoding, this character will be converted to Unicode escape format (only code point format supported currently).
   * Regular Expression search & replace.
   * Opens multiple files on single instance.

@@ -9,12 +9,16 @@
   * このプロジェクトは、継続的なバグ修正、改良、リファクタリングが維持された テキスト/バイナリエディタ を提供することを主要な目的としています。
 
 ## MadEdit 0.2.9 からの主要な変更点
+  * Added new **killer features**:
+     * BOM support for GB18030.
+     * 順序付きシーケンスを挿入
+     * Word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
+     * Word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
   * 追加 - アップデートの自動確認
   * 追加 - ブックマークに対応
   * 追加 - タブ毎の右クリックコンテキストメニュー
   * 追加 - 履歴の削除に対応
   * 追加 - トリプルクリックによる行選択
-  * 追加 - 順序付きシーケンスを挿入
   * 追加 - FreeBASIC 構文定義ファイル
   * 追加 - Windows の %APPDATA% ディレクトリに構成設定ファイルを配置するオプション
   * 改良 - "検索 / 置換" の対応
@@ -52,7 +56,7 @@
     * KOI8-R/U;
     * MS936(GBK\*), GB18030, MS950(Big5\*), Windows-31J(Shift-JIS\*);
     * その他.
-  * non-BMP Unicode 文字 (CJK 統合漢字拡張-B/C/D ポラード文字, 数学用英数字記号, 音楽記号, 絵文字 その他) に対応
+  * non-BMP Unicode 文字 (CJK 統合漢字拡張-B/C/D/E ポラード文字, 数学用英数字記号, 音楽記号, 絵文字 その他) に対応
   * 現在のエンコーディングで対応していない文字が入力された時、Unicode エスケープ文字で表示 (現在はコードポイントのみ対応)
   * 正規表現による検索 & 置換
   * シングルインスタンスで複数のファイルをオープン可能
