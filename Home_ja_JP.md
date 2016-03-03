@@ -9,11 +9,11 @@
   * このプロジェクトは、継続的なバグ修正、改良、リファクタリングが維持された テキスト/バイナリエディタ を提供することを主要な目的としています。
 
 ## MadEdit 0.2.9 からの主要な変更点
-  * Added new **killer features**:
-     * BOM support for GB18030.
+  **新たに追加された特殊機能**:
+     * GB18030 での BOMに対応
      * 順序付きシーケンスを挿入
-     * Word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
-     * Word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
+     * 単語の境界 -  中国語/日本語/タイ語/ラオ語/クメール語およびビルマ文字、その他
+     * Unicode® Standard Annex `#14`: Unicode 改行アルゴリズムで折り返し
   * 追加 - アップデートの自動確認
   * 追加 - ブックマークに対応
   * 追加 - タブ毎の右クリックコンテキストメニュー

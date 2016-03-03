@@ -69,13 +69,13 @@
   12. 修正三击不能选择自动换行的整行的问题。
   13. 修正文件再重启恢复后不能保持十六进制模式的问题。
   14. 修正常规文本模式下复制会将行尾符加倍的问题。
-  15. 更新简体中文翻译。
-  16. 更新简体中文翻译（Vincent_TW）。
-  17. 更新俄文翻译（Будинов Станислав \<stabud[at]yandex.ru>）。
-  18. 更新德文翻译（Ronny Steiner \<post[at]sirsteiner.de>）。
-  19. 更新波兰文翻译（Adam Massalski \<massaada[at]wp.pl>）。
-  20. 更新西班牙文翻译（Carlos Sánchez \<carlos1994sanchez[at]gmail.com>）。
-  21. 更新日文翻译（Tilt \<tiltstr[at]gmail.com>）。
+  15. 更新日文翻译（Tilt \<tiltstr[at]gmail.com>）。
+  16. 更新简体中文翻译。
+  17. 更新简体中文翻译（Vincent_TW）。
+  18. 更新俄文翻译（Будинов Станислав \<stabud[at]yandex.ru>）。
+  19. 更新德文翻译（Ronny Steiner \<post[at]sirsteiner.de>）。
+  20. 更新波兰文翻译（Adam Massalski \<massaada[at]wp.pl>）。
+  21. 更新西班牙文翻译（Carlos Sánchez \<carlos1994sanchez[at]gmail.com>）。
   22. 其他小修改及问题修正。
 
 ### 3.0

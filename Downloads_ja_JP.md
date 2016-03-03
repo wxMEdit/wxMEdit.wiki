@@ -55,31 +55,31 @@
 ## 更新履歴
 ### 3.1
 3.1
-  1.  added a new killer feature: word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
-  2.  added a new killer feature: word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
-  3.  added new feature: column align.
-  4.  added toolbar icon & shortcut for Inserting Ordered Sequence.
-  5.  changed End-of-Line mark patterns.
-  6.  updated Unicode block descriptions for Unicode 8.0 (require ICU 56 or higher).
-  7.  fixed incorrect word boundary with non-English characters when selecting word.
-  8.  fixed incorrect word-wrap with non-English letters.
-  9.  fixed broken characters input with numpad in wxMEdit that built with wxWidgets-3.0 GTK2.
-  10. fixed incorrect behavior of when Ctrl-Backspace pressed at beginning of a text file OR at zero-width selection in column mode.
-  11. fixed that cannot select the whole word wraped in different lines by double-click.
-  12. fixed that triple-click cannot select a whole wrapped line.
-  13. fixed that files are not keep in hex mode after restart & restore.
-  14. fixed newline redundance when copying in regular text mode.
-  15. 更新 - 簡体字中国語翻訳.
-  16. 更新 - 繁体字中国語翻訳 by Vincent_TW.
-  17. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  18. 更新 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
-  19. 更新 - ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
-  20. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
-  21. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
+  1.  追加 - 新たな特殊機能: 単語の境界 -  中国語/日本語/タイ語/ラオ語/クメール語およびビルマ文字、その他
+  2.  追加 - 新たな特殊機能: Unicode® Standard Annex `#14`: Unicode 改行アルゴリズムで折り返し
+  3.  追加 - 新たな機能: 列の調整.
+  4.  追加 - ツールバーアイコン & ショートカットを順序付きで挿入
+  5.  変更 - 末尾行のマーク パターン.
+  6.  更新 - Unicode ブロック説明を Unicode 8.0 にアップデート(ICU 56 以上が必要).
+  7.  修正 - 英語以外の文字で単語を選択した時の不正確な境界.
+  8.  修正 - 英語以外の文字での不正確な折り返し.
+  9.  修正 - wxWidgets-3.0 GTK2 でビルドされた wxMEdit において、テンキー入力時に文字が破損する不具合
+  10. 修正 - テキストファイルの先頭、または列モードで選択範囲がゼロの時に Ctrlキー + Backspace が押された時の振る舞い.
+  11. 修正 - 異なる行でダブルクリックした際に単語全体が選択されない不具合.
+  12. 修正 - トリプルクリックで行全体が選択されない不具合.
+  13. 修正 - 16進モードで再起動&復帰した際にファイルが保持されない不具合.
+  14. 修正 - 通常テキストモードでコピーした時の改行の冗長.
+  15. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
+  16. 更新 - 簡体字中国語翻訳.
+  17. 更新 - 繁体字中国語翻訳 by Vincent_TW.
+  18. 更新 - ロシア語翻訳 by Будинов Станислав \<stabud[at]yandex.ru>.
+  19. 更新 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
+  20. 更新 - ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
+  21. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
   22. その他マイナーチェンジとバグ修正.
 
 ### 3.0
-  1.  added a new killer feature: 順序付きシーケンスを挿入.
+  1.  追加 - 新たな特殊機能: 順序付きシーケンスを挿入.
   2.  追加 - 行番号毎にブックマークを表示/印刷するオプション.
   3.  追加 - 正規表現で改行のドット一致を有効にするオプション.
   4.  追加 - 検索/置換ダイアログが可視状態でない時、ステータスバーに検索メッセージを表示する機能.

@@ -69,13 +69,13 @@
   12. fixed that triple-click cannot select a whole wrapped line.
   13. fixed that files are not keep in hex mode after restart & restore.
   14. fixed newline redundance when copying in regular text mode.
-  15. обновлен перевод на традиционный китайский от Vincent_TW.
-  16. обновлена русская локализация от Станислав Будинов \<stabud[at]yandex.ru>.
-  17. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  18. обновлена немецкая локализация от Ronny Steiner \<post[at]sirsteiner.de>.
-  19. обновлена польская локализация от Adam Massalski \<massaada[at]wp.pl>.
-  20. обновлена испанская локализация от Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  21. обновлена японская локализация от Tilt \<tiltstr[at]gmail.com>.
+  15. обновлена японская локализация от Tilt \<tiltstr[at]gmail.com>.
+  16. обновлен перевод на традиционный китайский от Vincent_TW.
+  17. обновлена русская локализация от Станислав Будинов \<stabud[at]yandex.ru>.
+  18. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
+  19. обновлена немецкая локализация от Ronny Steiner \<post[at]sirsteiner.de>.
+  20. обновлена польская локализация от Adam Massalski \<massaada[at]wp.pl>.
+  21. обновлена испанская локализация от Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   22. другие незначительные изменения и исправления.
 
 ### 3.0

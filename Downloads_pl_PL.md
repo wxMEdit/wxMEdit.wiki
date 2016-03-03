@@ -69,13 +69,13 @@
   12. fixed that triple-click cannot select a whole wrapped line.
   13. fixed that files are not keep in hex mode after restart & restore.
   14. fixed newline redundance when copying in regular text mode.
-  15. zaktualizowano tłumaczenie na chiński uproszczony.
-  16. zaktualizowano tłumaczenie na chiński tradycyjny wykonane przez Vincent_TW.
-  17. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  18. updated German translation by Ronny Steiner \<post[at]sirsteiner.de>.
-  19. updated Polish translation by Adam Massalski \<massaada[at]wp.pl>.
-  20. zaktualizowano tłumaczenie na hiszpański wykonane przez Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
-  21. zaktualizowano tłumaczenie na japoński wykonane przez Tilt \<tiltstr[at]gmail.com>.
+  15. zaktualizowano tłumaczenie na japoński wykonane przez Tilt \<tiltstr[at]gmail.com>.
+  16. zaktualizowano tłumaczenie na chiński uproszczony.
+  17. zaktualizowano tłumaczenie na chiński tradycyjny wykonane przez Vincent_TW.
+  18. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
+  19. updated German translation by Ronny Steiner \<post[at]sirsteiner.de>.
+  20. updated Polish translation by Adam Massalski \<massaada[at]wp.pl>.
+  21. zaktualizowano tłumaczenie na hiszpański wykonane przez Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
   22. inne mniejsze zmiany i poprawki.
 
 ### 3.0
