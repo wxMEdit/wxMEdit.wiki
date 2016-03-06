@@ -70,12 +70,12 @@
   13. fixed that files are not keep in hex mode after restart & restore.
   14. fixed newline redundance when copying in regular text mode.
   15. обновлена японская локализация от Tilt \<tiltstr[at]gmail.com>.
-  16. обновлен перевод на традиционный китайский от Vincent_TW.
-  17. обновлена русская локализация от Станислав Будинов \<stabud[at]yandex.ru>.
-  18. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  19. обновлена немецкая локализация от Ronny Steiner \<post[at]sirsteiner.de>.
-  20. обновлена польская локализация от Adam Massalski \<massaada[at]wp.pl>.
-  21. обновлена испанская локализация от Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  16. обновлена испанская локализация от Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  17. обновлен перевод на традиционный китайский от Vincent_TW.
+  18. обновлена русская локализация от Станислав Будинов \<stabud[at]yandex.ru>.
+  19. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
+  20. обновлена немецкая локализация от Ronny Steiner \<post[at]sirsteiner.de>.
+  21. обновлена польская локализация от Adam Massalski \<massaada[at]wp.pl>.
   22. другие незначительные изменения и исправления.
 
 ### 3.0

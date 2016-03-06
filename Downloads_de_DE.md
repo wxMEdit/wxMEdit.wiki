@@ -69,14 +69,14 @@
   12. fixed that triple-click cannot select a whole wrapped line.
   13. fixed that files are not keep in hex mode after restart & restore.
   14. fixed newline redundance when copying in regular text mode.
-  15. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>
-  16. aktualisiert: Übersetzung Vereinfachtes Chinesisch
-  17. aktualisiert: Übersetzung Traditionelles Chinesisch von Vincent_TW
-  18. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  19. aktualisiert: Übersetzung Deutsch von Ronny Steiner \<post[at]sirsteiner.de>.
-  20. aktualisiert: Übersetzung Polnisch von Adam Massalski \<massaada[at]wp.pl>.
-  21. aktualisiert: Übersetzung Spanisch von Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
-  22. andere kleine Änderungen und Fehlerbeseitigungen
+  15. aktualisiert: Übersetzung Japanisch von Tilt \<tiltstr[at]gmail.com>.
+  16. aktualisiert: Übersetzung Spanisch von Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  17. aktualisiert: Übersetzung Vereinfachtes Chinesisch.
+  18. aktualisiert: Übersetzung Traditionelles Chinesisch von Vincent_TW.
+  19. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
+  20. aktualisiert: Übersetzung Deutsch von Ronny Steiner \<post[at]sirsteiner.de>.
+  21. aktualisiert: Übersetzung Polnisch von Adam Massalski \<massaada[at]wp.pl>.
+  22. andere kleine Änderungen und Fehlerbeseitigungen.
 
 ### 3.0
   1.  added a new killer feature: Einfügen von Zahlenfolgen

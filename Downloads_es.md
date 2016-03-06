@@ -55,37 +55,37 @@
 ## Hitorial de cambios
 ### 3.1
 3.1
-  1.  added a new killer feature: word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
-  2.  added a new killer feature: word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
-  3.  added new feature: column align.
-  4.  added toolbar icon & shortcut for Inserting Ordered Sequence.
-  5.  changed End-of-Line mark patterns.
-  6.  updated Unicode block descriptions for Unicode 8.0 (require ICU 56 or higher).
-  7.  fixed incorrect word boundary with non-English characters when selecting word.
-  8.  fixed incorrect word-wrap with non-English letters.
-  9.  fixed broken characters input with numpad in wxMEdit that built with wxWidgets-3.0 GTK2.
-  10. fixed incorrect behavior of when Ctrl-Backspace pressed at beginning of a text file OR at zero-width selection in column mode.
-  11. fixed that cannot select the whole word wraped in different lines by double-click.
-  12. fixed that triple-click cannot select a whole wrapped line.
-  13. fixed that files are not keep in hex mode after restart & restore.
-  14. fixed newline redundance when copying in regular text mode.
+  1.  Añadida nueva característica matadora: Límite de palabra con caracteres Chino/Japonés/Tailandés/Lao/Khmer y Birmano etc.
+  2.  Añadida nueva característica matadora: Ajuste de línea cumple con el estándar Unicode® Anexo `#14`: Algoritmo de fin de línea Unicode.
+  3.  añadida una característica: alinear columna.
+  4.  añadido icono a la barra de herramientas & acceso directo para Introducir secuencia ordenada ordenada.
+  5.  cambiado patrones de marca de fin de línea.
+  6.  actualizada descripciones de bloques Unicode a Unicode 8.0 (requiere ICU 56 o superior).
+  7.  corregido límite de la palabra incorrecto con caracteres no ingleses al seleccionar palabra.
+  8.  corregido ajuste de línea incorrecto con caracteres no ingleses.
+  9.  corregida entrada de caracteres rotos con teclado numérico es wxMEdit construido con wxWidgets-3.0 GTK2.
+  10. corregido comportamiento incorrecto cuando se pulsa Ctrl-Retroceso al inicio de un archivo de texto o en la selección de ancho cero en el modo de columna.
+  11. corregido que no se puede seleccionar la palabra entera ajustada en diferentes líneas haciendo doble clic.
+  12. corregido que el triple clic no puede seleccionar una línea entera ajustada.
+  13. corregido que los archivos no se guardan en el modo hexadecimal después de reiniciar & restaurar.
+  14. corregida redundancia de nueva línea cuando se copia en el modo de texto normal.
   15. actualizada traducción al Japonés por Tilt \<tiltstr[at]gmail.com>.
-  16. actualizada traducción al Chino Simplificado.
-  17. actualizada traducción al Chino Tradicional por Vincent_TW.
-  18. actualizada traducción al Ruso por Станислав Будинов \<stabud[at]yandex.ru>.
-  19. actualizada traducción al Alemán por Ronny Steiner \<post[at]sirsteiner.de>.
-  20. actualizada traducción al Polaco por Adam Massalski \<massaada[at]wp.pl>.
-  21. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  16. actualizada traducción al Español por Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  17. actualizada traducción al Chino Simplificado.
+  18. actualizada traducción al Chino Tradicional por Vincent_TW.
+  19. actualizada traducción al Ruso por Станислав Будинов \<stabud[at]yandex.ru>.
+  20. actualizada traducción al Alemán por Ronny Steiner \<post[at]sirsteiner.de>.
+  21. actualizada traducción al Polaco por Adam Massalski \<massaada[at]wp.pl>.
   22. otros cambios menores y correcciones de errores.
 
 ### 3.0
-  1.  added a new killer feature: Insertar secuencia ordenada.
+  1.  añadida una nueva característica matadora: Insertar secuencia ordenada.
   2.  añadida nuevas opciones para mostrar/imprimir marcador independiente del número de línea.
   3.  añadida una opción de activar punto coincidencia de nueva línea en expresión regular.
   4.  añadida una característica: Mostrar mensaje de busqueda en la barra de estado cuando el cuadro de diálogo Buscar/Reemplazar es invisible.
   5.  una mejor apariencia de marcadores para visualización e impresión.
   6.  mejorado el patrón marca de Tab y EOF, que sea fácil distinguir la marca Tab de marca de espacio.
-  7.  fixed that there are too few characters limited in a line with certain word wrap settings.
+  7.  corregido que hay muy pocos caracteres limitados en una línea con cierta configuración de ajuste de línea.
   8.  corregido que la anchura de los elementos de lista en el Diálogo de Ajustes de Resaltado de Sintaxis no se actualizan al redimensionarse.
   9.  corregido que no responde al contar/sustituir todas las afirmaciones de longitud cero.
   10. actualizadas las descripciones de bloques Unicode a Unicode 7.0 (requiere ICU 54 o superior).

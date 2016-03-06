@@ -70,12 +70,12 @@
   13. 修正 - 16進モードで再起動&復帰した際にファイルが保持されない不具合.
   14. 修正 - 通常テキストモードでコピーした時の改行の冗長.
   15. 更新 - 日本語翻訳 by Tilt \<tiltstr[at]gmail.com>.
-  16. 更新 - 簡体字中国語翻訳.
-  17. 更新 - 繁体字中国語翻訳 by Vincent_TW.
-  18. 更新 - ロシア語翻訳 by Будинов Станислав \<stabud[at]yandex.ru>.
-  19. 更新 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
-  20. 更新 - ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
-  21. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
+  16. 更新 - スペイン語翻訳 by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>
+  17. 更新 - 簡体字中国語翻訳.
+  18. 更新 - 繁体字中国語翻訳 by Vincent_TW.
+  19. 更新 - ロシア語翻訳 by Будинов Станислав \<stabud[at]yandex.ru>.
+  20. 更新 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
+  21. 更新 - ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
   22. その他マイナーチェンジとバグ修正.
 
 ### 3.0

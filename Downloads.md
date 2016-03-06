@@ -70,12 +70,12 @@
   13. fixed that files are not keep in hex mode after restart & restore.
   14. fixed newline redundance when copying in regular text mode.
   15. updated Japanese translation by Tilt \<tiltstr[at]gmail.com>.
-  16. updated Simplified Chinese translation.
-  17. updated Traditional Chinese translation by Vincent_TW.
-  18. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  19. updated German translation by Ronny Steiner \<post[at]sirsteiner.de>.
-  20. updated Polish translation by Adam Massalski \<massaada[at]wp.pl>.
-  21. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  16. updated Spanish translation by Carlos Sánchez \<carlos1994sanchez[at]gmail.com>.
+  17. updated Simplified Chinese translation.
+  18. updated Traditional Chinese translation by Vincent_TW.
+  19. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
+  20. updated German translation by Ronny Steiner \<post[at]sirsteiner.de>.
+  21. updated Polish translation by Adam Massalski \<massaada[at]wp.pl>.
   22. other minor changes and bug fixes.
 
 ### 3.0

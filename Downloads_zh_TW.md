@@ -70,12 +70,12 @@
   13. fixed that files are not keep in hex mode after restart & restore.
   14. fixed newline redundance when copying in regular text mode.
   15. 更新日文翻譯（Tilt \<tiltstr[at]gmail.com>）。
-  16. 更新簡體中文翻譯。
-  17. 更新繁體中文翻譯（Vincent_TW）。
-  18. 更新俄文翻譯（Будинов Станислав \<stabud[at]yandex.ru>）。
-  19. 更新德文翻譯（Ronny Steiner \<post[at]sirsteiner.de>）。
-  20. 更新波蘭文翻譯（Adam Massalski \<massaada[at]wp.pl>）。
-  21. 更新西班牙文翻譯（Carlos Sanchez \<carlos1994sanchez[at]gmail.com>）。
+  16. 更新西班牙文翻譯（Carlos Sanchez \<carlos1994sanchez[at]gmail.com>）。
+  17. 更新簡體中文翻譯。
+  18. 更新繁體中文翻譯（Vincent_TW）。
+  19. 更新俄文翻譯（Будинов Станислав \<stabud[at]yandex.ru>）。
+  20. 更新德文翻譯（Ronny Steiner \<post[at]sirsteiner.de>）。
+  21. 更新波蘭文翻譯（Adam Massalski \<massaada[at]wp.pl>）。
   22. 其它小修改及問題修正。
 
 ### 3.0

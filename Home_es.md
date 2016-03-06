@@ -9,11 +9,11 @@
   * El propósito de este proyecto es proporcionar un editor de Texto/Hexadecimal continuamente mantenido con correcciones de errores, mejoras y refactorizar.
 
 ## Cambios principales desde MadEdit 0.2.9
-  * Added new **killer features**:
-     * BOM support for GB18030.
+  * Añadida nuevas **características matadoras**:
+     * Soporte de BOM para GB18030.
      * Insertar secuencia ordenada.
-     * Word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
-     * Word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
+     * Límite de palabra con caracteres Chino/Japonés/Tailandés/Lao/Khmer y Birmano etc.
+     * Ajuste de línea cumple con el estándar Unicode® Anexo `#14`: Algoritmo de fin de línea Unicode.
   * Añadido comprobar automáticamente si hay actualizaciones.
   * Añdido soporte de marcador.
   * Añadido menú contextual del botón derecho para cada pestaña.
