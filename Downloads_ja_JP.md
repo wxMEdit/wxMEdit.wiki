@@ -74,9 +74,10 @@
   17. 更新 - 簡体字中国語翻訳.
   18. 更新 - 繁体字中国語翻訳 by Vincent_TW.
   19. 更新 - ロシア語翻訳 by Будинов Станислав \<stabud[at]yandex.ru>.
-  20. 更新 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
-  21. 更新 - ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>.
-  22. その他マイナーチェンジとバグ修正.
+  20. その他マイナーチェンジとバグ修正.
+
+<!--   20. 更新 - ドイツ語翻訳 by Ronny Steiner \<post[at]sirsteiner.de>.
+  21. 更新 - ポーランド語翻訳 by Adam Massalski \<massaada[at]wp.pl>. -->
 
 ### 3.0
   1.  追加 - 新たな特殊機能: 順序付きシーケンスを挿入.

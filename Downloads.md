@@ -74,9 +74,7 @@
   17. updated Simplified Chinese translation.
   18. updated Traditional Chinese translation by Vincent_TW.
   19. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  20. updated German translation by Ronny Steiner \<post[at]sirsteiner.de>.
-  21. updated Polish translation by Adam Massalski \<massaada[at]wp.pl>.
-  22. other minor changes and bug fixes.
+  20. other minor changes and bug fixes.
 
 ### 3.0
   1.  added a new killer feature: insert ordered sequence.

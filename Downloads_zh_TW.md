@@ -1,6 +1,6 @@
 <!-- vim: set ambw=double: -->
 <!-- order by Language Name in English -->
-**[简体中文](Downloads_zh_CN) 正體中文 [English](Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Polski](Downloads_pl_PL) [Русский](Downloads_ru_RU) [Español](Downloads_es)**
+**[简体中文](Downloads_zh_CN) 繁體中文 [English](Downloads) [Deutsch](Downloads_de_DE) [日本語](Downloads_ja_JP) [Polski](Downloads_pl_PL) [Русский](Downloads_ru_RU) [Español](Downloads_es)**
 # 下載
 <!--## 預發佈版
 **最新的預發佈版：2.9.9.3。**
@@ -55,31 +55,29 @@
 ## 更動記錄
 ### 3.1
 3.1
-  1.  added a new killer feature: word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
-  2.  added a new killer feature: word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
-  3.  added new feature: column align.
-  4.  added toolbar icon & shortcut for Inserting Ordered Sequence.
-  5.  changed End-of-Line mark patterns.
-  6.  updated Unicode block descriptions for Unicode 8.0 (require ICU 56 or higher).
-  7.  fixed incorrect word boundary with non-English characters when selecting word.
-  8.  fixed incorrect word-wrap with non-English letters.
-  9.  fixed broken characters input with numpad in wxMEdit that built with wxWidgets-3.0 GTK2.
-  10. fixed incorrect behavior of when Ctrl-Backspace pressed at beginning of a text file OR at zero-width selection in column mode.
-  11. fixed that cannot select the whole word wraped in different lines by double-click.
-  12. fixed that triple-click cannot select a whole wrapped line.
-  13. fixed that files are not keep in hex mode after restart & restore.
-  14. fixed newline redundance when copying in regular text mode.
-  15. 更新日文翻譯（Tilt \<tiltstr[at]gmail.com>）。
-  16. 更新西班牙文翻譯（Carlos Sanchez \<carlos1994sanchez[at]gmail.com>）。
+  1.  增加新的殺手級功能：中文、日文、泰文、高棉文以及緬甸文等斷字。
+  2.  增加新的殺手級功能：自動換行符合 Unicode® 標準附件 `#14`: Unicode 換行演算法。
+  3.  增加新功能：列對齊。
+  4.  為插入有序序列增加工具列圖示及快速鍵。
+  5.  變更行尾符號圖案。
+  6.  更新 Unicode 8.0 的 Unicode 區塊描述（需要 ICU 56 或更高版本）。
+  7.  修正選擇非英語字時字語邊界錯誤。
+  8.  修正非英語字母自動換行錯誤。
+  9.  修正用 wxWidgets-3.0 GTK2 編譯的 wxMEdit 小鍵區輸入會亂碼的問題。
+  10. 修正在檔案開頭或者列模式的零寬度選區上按 Ctrl-Backspace 錯誤行為問題。
+  11. 修正雙按不能選擇被自動換行到不同行的整個單字的問題。
+  12. 修正三按不能選擇自動換行的整行的問題。
+  13. 修正檔案再重啟恢復後不能保持十六進位模式的問題。
+  14. 修正一般文字模式下複製會將行尾符號加倍的問題。
+  15. 更新西班牙文翻譯（Carlos Sanchez \<carlos1994sanchez[at]gmail.com>）。
+  16. 更新日文翻譯（Tilt \<tiltstr[at]gmail.com>）。
   17. 更新簡體中文翻譯。
   18. 更新繁體中文翻譯（Vincent_TW）。
   19. 更新俄文翻譯（Будинов Станислав \<stabud[at]yandex.ru>）。
-  20. 更新德文翻譯（Ronny Steiner \<post[at]sirsteiner.de>）。
-  21. 更新波蘭文翻譯（Adam Massalski \<massaada[at]wp.pl>）。
-  22. 其它小修改及問題修正。
+  20. 其它小修改及問題修正。
 
 ### 3.0
-  1.  added a new killer feature：插入有序序列。
+  1.  增加新的殺手級功能：插入有序序列。
   2.  增加新選項顯示/列印書籤，獨立於行號顯示/列印。
   3.  增加是否在正規運算式中啟用點符合換行的選項。
   4.  增加功能：當尋找/取代對話框不可見時尋找資訊顯示在狀態列。

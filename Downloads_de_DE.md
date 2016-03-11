@@ -74,9 +74,10 @@
   17. aktualisiert: Übersetzung Vereinfachtes Chinesisch.
   18. aktualisiert: Übersetzung Traditionelles Chinesisch von Vincent_TW.
   19. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  20. aktualisiert: Übersetzung Deutsch von Ronny Steiner \<post[at]sirsteiner.de>.
-  21. aktualisiert: Übersetzung Polnisch von Adam Massalski \<massaada[at]wp.pl>.
-  22. andere kleine Änderungen und Fehlerbeseitigungen.
+  20. andere kleine Änderungen und Fehlerbeseitigungen.
+
+<!--   20. aktualisiert: Übersetzung Deutsch von Ronny Steiner \<post[at]sirsteiner.de>.
+  21. aktualisiert: Übersetzung Polnisch von Adam Massalski \<massaada[at]wp.pl>. -->
 
 ### 3.0
   1.  added a new killer feature: Einfügen von Zahlenfolgen

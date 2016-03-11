@@ -9,11 +9,11 @@
   * 本項目旨在提供一個持續維護、有 bug 修護、功能改善及重構的文字/十六進位編輯器。
 
 ## 相對 MadEdit 0.2.9 主要更動
-  * Added new **killer features**:
-     * BOM support for GB18030.
+  * 新增**殺手級功能**:
+     * GB18030 的 BOM 支援。
      * 插入有序序列。
-     * Word boundary with Chinese/Japanese/Thai/Lao/Khmer and Burmese characters etc.
-     * Word-wrap meet the Unicode® Standard Annex `#14`: Unicode Line Breaking Algorithm.
+     * 中文、日文、泰文、高棉文以及緬甸文等斷字。
+     * 自動換行符合 Unicode® 標準附件 `#14`: Unicode 換行演算法。
   * 新增自動更新檢測功能。
   * 新增書籤功能。
   * 新增分頁右鍵功能表。

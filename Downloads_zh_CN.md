@@ -74,9 +74,7 @@
   17. 更新简体中文翻译。
   18. 更新简体中文翻译（Vincent_TW）。
   19. 更新俄文翻译（Будинов Станислав \<stabud[at]yandex.ru>）。
-  20. 更新德文翻译（Ronny Steiner \<post[at]sirsteiner.de>）。
-  21. 更新波兰文翻译（Adam Massalski \<massaada[at]wp.pl>）。
-  22. 其他小修改及问题修正。
+  20. 其他小修改及问题修正。
 
 ### 3.0
   1.  添加杀手级功能：插入有序序列。

@@ -74,9 +74,10 @@
   17. обновлен перевод на традиционный китайский от Vincent_TW.
   18. обновлена русская локализация от Станислав Будинов \<stabud[at]yandex.ru>.
   19. updated Russian translation by Будинов Станислав \<stabud[at]yandex.ru>.
-  20. обновлена немецкая локализация от Ronny Steiner \<post[at]sirsteiner.de>.
-  21. обновлена польская локализация от Adam Massalski \<massaada[at]wp.pl>.
-  22. другие незначительные изменения и исправления.
+  20. другие незначительные изменения и исправления.
+
+<!--   20. обновлена немецкая локализация от Ronny Steiner \<post[at]sirsteiner.de>.
+  21. обновлена польская локализация от Adam Massalski \<massaada[at]wp.pl>. -->
 
 ### 3.0
   1.  added a new killer feature: вставка упорядоченной последовательности.

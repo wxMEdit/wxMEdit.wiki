@@ -74,9 +74,10 @@
   17. actualizada traducción al Chino Simplificado.
   18. actualizada traducción al Chino Tradicional por Vincent_TW.
   19. actualizada traducción al Ruso por Станислав Будинов \<stabud[at]yandex.ru>.
-  20. actualizada traducción al Alemán por Ronny Steiner \<post[at]sirsteiner.de>.
-  21. actualizada traducción al Polaco por Adam Massalski \<massaada[at]wp.pl>.
-  22. otros cambios menores y correcciones de errores.
+  20. otros cambios menores y correcciones de errores.
+
+<!--   20. actualizada traducción al Alemán por Ronny Steiner \<post[at]sirsteiner.de>.
+  21. actualizada traducción al Polaco por Adam Massalski \<massaada[at]wp.pl>. -->
 
 ### 3.0
   1.  añadida una nueva característica matadora: Insertar secuencia ordenada.
