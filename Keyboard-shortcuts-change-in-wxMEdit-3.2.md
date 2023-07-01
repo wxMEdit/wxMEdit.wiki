@@ -1,5 +1,5 @@
 
-| Menu item / Command | Old Shortcut keys | New Shortcut key   |
+| Menu item / Command | Old shortcut keys | New shortcut key   |
 | ------------ | ------------ | ------------ |
 | Edit - Insert Ordered Sequence... | ~~`Ctrl-Alt-N`~~ | <kbd>Shift</kbd>-<kbd>Alt</kbd>-<kbd>N</kbd> |
 | View - Fixed Width Mode | ~~`Ctrl-Alt-F`~~ | <kbd>Shift</kbd>-<kbd>Alt</kbd>-<kbd>F</kbd> |
