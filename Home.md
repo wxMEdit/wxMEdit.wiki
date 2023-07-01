@@ -52,7 +52,7 @@ See [ChangeLog](/hltj/wxMEdit/blob/master/ChangeLog) for more changes.
   * Users can change the encoding of files at runtime like Web-Browsers.
   * Supports many encodings, e.g.:
     * Unicode (UTF-8, UTF-16/32 with Little or Big Endian);
-    * ISO-8859-1~16, Windows-1250~1258;
+    * ISO-8859-1\~16, Windows-1250\~1258;
     * KOI8-R/U;
     * MS936(GBK\*), GB18030, MS950(Big5\*), Windows-31J(Shift-JIS\*);
     * etc.
