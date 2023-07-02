@@ -1,3 +1,5 @@
+> **Note:** There were alternative shortcuts for the same operation as the deleted ones.  
+e.g. You can still use <kbd>Ctrl</kbd>-<kbd>L</kbd> for "Edit - Delete Line", <kbd>Ctrl</kbd>-<kbd>↑</kbd> for "Scroll text up one line", etc.
 
 | Menu item / Command | Old shortcut keys | New shortcut key   |
 | ------------ | ------------ | ------------ |
