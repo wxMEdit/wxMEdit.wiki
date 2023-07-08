@@ -1,5 +1,8 @@
-> **Note:** There were alternative shortcuts for the same operation as the deleted ones.  
+> **Note:** 
+> - There were alternative shortcuts for the same operation as the deleted ones.  
 e.g. You can still use <kbd>Ctrl</kbd>-<kbd>L</kbd> for "Edit - Delete Line", <kbd>Ctrl</kbd>-<kbd>↑</kbd> for "Scroll text up one line", etc.
+> - Keypad shortcuts have also been added as alternatives to the corresponding shortcuts.  
+e.g. You can now use <kbd>Ctrl</kbd>-<kbd>KP_↑</kbd> for "Scroll text up one line", <kbd>Alt</kbd>-<kbd>KP_3</kbd> for "View - Hex Mode", etc.
 
 | Menu item / Command | Old shortcut key | New shortcut key   |
 | ------------ | ------------ | ------------ |
